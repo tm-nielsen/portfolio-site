@@ -3,6 +3,30 @@ title: Session Log
 ---
 Listed in reverse order *(most recent on top)*, a brief summary and lessons learned from each session so far.
 
+## #9 - Hellevator
+This time around I was delighted by a a wonderful fleshed out and dynamic character, created and shared multiple days before the session *(including art!). It was magical. Other players were then able to riff on the concept when creating their own characters. This eases the creative process, but also provides massive benefits to character dynamics as players come in with those in mind.
+
+Another player made their character on the commute, combining "elevator maintenance" with the PC shared earlier to create another fantastic character who also served as an excellent compliment to the first.
+
+The third player made their character at the table *(working from a concept sparked before the session)*.
+This is fine, but indicated the need to stress how helpful it is to share characters even if they aren't "complete" or "final".
+
+I continue to practice the complex craft of wrapping a story around the characters, slowly coming to terms with the heavier handed approach which is often necessary. There remains significant room for improvement.
+
+The structure of the last few sessions *(roughly)*:
+1. system recap
+2. "writer's room" questions exploring characters and their dynamics
+3. flow into a scene
+4. introduce / explore spooky element
+
+Part 3 is weak and unnecessary, often a neutral introductory context. I appreciate any and all space for character work but pacing flags for players who expect/enjoy a more engaging narrative *(most if not all of them)*. Unfortunately, this time tends to be the buffer I need to find a thread to follow. It is indeed where I most often find the thread.
+
+I endeavour to shorten this block to the point of eliminating it, starting stories in the action. Most needed is practice in my finding that thread and committing to it. However, knowing the PCs I am working with beforehand is also key. It is much easier and more effective to combine each character's "Paranormal Angst" into a common antagonist.
+
+### Lessons
+- sharing characters *(in any stage)* before the session is key
+- gotta jump right into it
+
 ## #8 - Ghost Dad Party Prep
 Having been some time, I was motivated to run another session by a new goal to play at least once a month. Cautiously scheduled with only two players confirmed. It was fantastic. My faith in the game is restored.
 
