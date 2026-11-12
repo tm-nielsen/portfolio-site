@@ -3,6 +3,17 @@ title: Session Log
 ---
 Listed in reverse order *(most recent on top)*, a brief summary and lessons learned from each session so far.
 
+## #10 - Halloween Special
+The first session I've run virtually. Kept a digital whiteboard up with vibes and damage numbers. The storytelling went *fine*, but the collaborative experience really suffers from the lack of physical game elements. Not as catastrophic as it could be.
+
+This comes with a hefty dosage of salt: competent players with experience in multiple systems. Even so, I was pleasantly surprised. Would not recommend running this system virtually. Mechanical interruption is amplified to a point where it needs to be crunchy enough to be worth it. Either play Sentiment or just play pretend like real gamers.
+
+Having player characters in advance also gave me time to stew on an idea I really, really liked. Even better, this idea worked wonderfully in session. There is still much work to do in reducing my time to inciting incident.
+
+### Lessons
+- can work online, though it suffers
+- still need practice on jumping right into it
+
 ## #9 - Hellevator
 This time around I was delighted by a a wonderful fleshed out and dynamic character, created and shared multiple days before the session *(including art!). It was magical. Other players were then able to riff on the concept when creating their own characters. This eases the creative process, but also provides massive benefits to character dynamics as players come in with those in mind.
 
