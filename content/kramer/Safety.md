@@ -14,7 +14,7 @@ Each provides a *(hopefully)* easily communicated and understood way to bail out
 > This could head in a bad direction, let's steer away.
 
 ### "Ouch"
-> A boundary has been crossed
+> That sucked for me, let's not do it anymore.
 
 ### "Time Out"
 > Stop the game. Let's debrief.

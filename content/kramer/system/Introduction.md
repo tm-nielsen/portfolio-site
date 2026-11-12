@@ -11,7 +11,7 @@ As a player, you inhabit and describe one of the characters this story is about.
 
 The facilitator is your [dramaturg](https://en.wikipedia.org/wiki/Dramaturgy): a subject matter expert on the context in which you are playing and active consultant in the emotional or thematic resonance of your character's internal motivations.
 
-You are an actor, the facilitator is both your coach and the stage you play on.
+You are a writer-performer, the facilitator is your coach and the stage you play on.
 
 ***You ask What, they ask Why.***
 

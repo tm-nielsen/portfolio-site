@@ -3,6 +3,17 @@ title: Character Creation
 ---
 <script src="/scripts/input_cookies.js" defer></script>
 
+Sharing your character is extremely helpful for other players in thinking of their own.  
+The earlier, the better.
+
+| If you have: | ... |
+| --- | --- |
+| 1 minute | pick a background, share the first couple things that come to mind |
+| 10 minutes | brainstorm some basic attribute ideas, assign them colours |
+| 30 minutes | get weird and silly with it |
+
+Full points for partial work.
+
 - [ ] Connection to the College
 - <label>Red Attribute:<input type="text"/></label>
 - <label>Blue Attribute:<input type="text"/></label>
