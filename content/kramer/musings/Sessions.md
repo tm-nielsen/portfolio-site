@@ -3,6 +3,18 @@ title: Session Log
 ---
 Listed in reverse order *(most recent on top)*, a brief summary and lessons learned from each session so far.
 
+## #11 - Anticipation of a Second Horse
+Back in person with a spread of four players, character creation largely happened at the table. By the time this is done, I am generally eager to get moving. This means less inter-player collaboration and much less feedback on my part, resulting in a lack of built-in character relationships and few attributes complimentary to meaningful play.
+
+Making characters before the session remains ideal. However, when it does happen on the table, more effort and attention on my part would likely improve the experience of everyone at the table along with the story we are able to create.
+
+In addition to the time taken to create them, fresh characters also demand a more significant prompted introduction. This can conflict with pacing. In addition to the standard ways in which my interest in the player characters conflicts with my ability to get the story started, I am even more hesitant to jump right in when we don't know who's jumping.
+
+Another old note is a persistent lack of mechanical initiative from most players. This is expected and understandable. I hope to abate this with an iterative pre-session facilitator script.
+
+### Lessons
+- say no more
+
 ## #10 - Halloween Special
 The first session I've run virtually. Kept a digital whiteboard up with vibes and damage numbers. The storytelling went *fine*, but the collaborative experience really suffers from the lack of physical game elements. Not as catastrophic as it could be.
 
